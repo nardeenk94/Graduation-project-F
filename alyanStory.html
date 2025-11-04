@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+
+
+    <!-- سلايدر القصص  -->
+    <section class="large-stories">
+        <div class="container-fluid p-0">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style=" 
+                        background-image: url('img/alyan.jpg'); 
+                        background-size: cover; 
+                        background-position: center 40%; 
+                        background-repeat: no-repeat;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+                        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+                            <p class="stories-titels">Al-Alyan Family</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- سهم يسار  -->
+                <div id="prevBtn" class="carousel-control-prev" style="cursor: pointer;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </div>
+
+                <!-- سهم يمين -->
+                <div id="nextBtn" class="carousel-control-next" style="cursor: pointer;">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </div>
+            </div>
+            <div class="thestory">
+                <p class="d-flex justify-content-center align-items-center text-start story-padding story-text">"The
+                    Story of the Al-Alyan Family
+                    A tree that lost all its leaves in the autumn of loss.
+                    Her gaze froze as she read a message on Telegram — news of a strike that had targeted the house
+                    where her family had sought refuge after fleeing from Al-Shati Camp in Gaza City to Al-Nuseirat Camp
+                    in the central Gaza Strip, at dawn on November 21, 2023.
+                    For a few seconds, her mind went blank as she watched a video showing the recovery of 48 bodies,
+                    among them her parents, brothers, sisters, their children, and the sister and children of the
+                    homeowner.
+                    Sabrin Alayan watched the leaves of her family tree fall one by one — the branches stripped bare,
+                    the roots torn from the ground. The autumn of loss had descended upon the hearts of the survivors.
+                    Time stopped for her, or perhaps she was trapped in a nightmare she couldn’t wake from.
+                    Hours passed as her mind flooded with questions, her heart overwhelmed with unbearable pain. Tears
+                    streamed down her face as she looked, in disbelief, at the names of her loved ones written on brown
+                    body bags, containing fragments of the family she once knew. She burned with a grief she had never
+                    known — never imagining she would live to witness the collective disappearance of her entire family.
+                    Just two days before the humanitarian truce, a massacre was committed against the Alayan family. For
+                    four days, rescue teams continued to recover bodies from beneath the rubble of the three-story house
+                    — leveled to the ground by Israeli warplanes. The home belonged to Dr. Abdul Latif Al-Hajj.
+                    A “Safe” Home
+                    When the residents of Gaza City and northern Gaza were forced to flee amid the ongoing genocidal
+                    war, the Alayan family — originally from Al-Shati Camp — decided to evacuate like many others. Their
+                    destination was the home of Sabrin’s sister Aya, an employee with the UN Development Programme
+                    (UNDP), and her husband Dr. Abdul Latif, who had opened their doors to host dozens of displaced
+                    relatives, believing their home was safe and away from the reach of Israeli airstrikes.
+                    “My father, Abdul Aziz Alayan; my brothers, Mohammad, Mahmoud, and Yousef; and their families; and
+                    my sisters, Nisreen and Jihan, with their children — all went to Aya’s house two weeks after the war
+                    began, thinking it was safe,” recounts Sabrin Alayan, their sister living abroad, her voice breaking
+                    with tears as she tells the story of a family uprooted and annihilated, losing 37 members from their
+                    close circle alone.
+                    Her sobs interrupt her words before she gathers her strength to continue:
+                    “We kept hoping to find survivors, but when I saw the building flattened, all hope faded. I zoomed
+                    in on photos and saw the names written on the body bags — my father, my mother, my brothers. Those
+                    moments were beyond comprehension.”
+                    From the top of the family tree, her father Abdul Aziz (86) and mother Zainab Al-Ghoul were killed.
+                    Her brother Mahmoud, a coordinator at the Civil Affairs Office, was martyred with his wife and four
+                    children — the youngest only three months old. Her brother Mohammad was killed with his four
+                    children, aged between 6 and 14, while his wife Noor Adnan Al-Ghoul survived but lost her entire
+                    family. Noor’s mother — the widow of martyr Adnan Al-Ghoul — also died in the bombing.
+                    Her brother Yousef, a nurse at the Eye Hospital, was martyred, though his wife and children survived
+                    because they were staying elsewhere that night. Her sister Nisreen was killed with her sons —
+                    pharmacist Issam, his two children, and engineer Hossam Abdel Rabbo, who worked for Ooredoo Telecom,
+                    and his son. Nisreen’s daughters — Isra’a, Afnan, Misk, and Raghad — were all martyred too, most of
+                    them recent university graduates.
+                    Her sister Jihan was martyred with her husband Khaled Al-Hamlaoui, their son Mousa, and daughter
+                    Lina, along with Lina’s husband and two young children, Yahya and Lynn.
+                    From the Al-Hajj family, Sarah, Qassam, and Deema Al-Hajj were also killed — Deema along with her
+                    husband and infant child; she had worked for the World Health Organization (WHO).
+                    The only survivors were Dr. Abdul Latif Al-Hajj, who was at work at the hospital during the strike,
+                    and his wife Aya, who suffered fractures in her chest. Their daughter was injured, while their two
+                    grandchildren survived: Abdul Rahman (7), with pelvic fractures, and Aya (14 days old), who was born
+                    during the war and miraculously pulled alive from under the rubble, despite brain bleeding. Two
+                    other children from the extended family also survived.
+                    An Empty Land
+                    The Alayan family owned a large plot of farmland in northern Gaza, inherited from their mother. It
+                    was a gathering place on weekends and holidays.
+                    “Our family was close-knit and well-known — peaceful people with respected jobs, devoted to
+                    education and sports. Some of my nephews studied music at the Edward Said National Conservatory,
+                    others played basketball,” Sabrin recalls.
+                    She remembers their unity fondly:
+                    “We were always together. Cousins felt like siblings. There was so much love.”
+                    Her voice trembles with grief as she continues:
+                    “We always met for joyful occasions — Thursday and Friday nights on the farm, family iftars during
+                    Ramadan, and large gatherings during Eid. There was so much life and laughter.”
+                    Now, only six sisters remain — three abroad and three in Gaza: Aya, who lost her children and home;
+                    Ummiya; and Suhair, who undertook the painful task of identifying all the bodies, recognizing her
+                    loved ones among the torn remains.
+                    “We face a long journey of pain,” Sabrin says quietly. “It still feels like a dream we can’t wake up
+                    from.”
+                    The Alayan family is gone, but their farmland stands as a silent witness to the memories they once
+                    built there — a place that now echoes with the absence of laughter. Their home in Al-Shati Camp lies
+                    abandoned, its doors forever closed.
+                    Faces and names that once filled generations now exist only in a single framed photograph — a family
+                    tree reduced to a grave, marked by a single stone bearing witness to one of the countless crimes of
+                    genocide committed by the Israeli occupation in Gaza.
+                </p>
+                <hr>
+
+                <div class="sec-m px-3 mb-5">
+                    <div class="gap-2 pb-3 mt-4 explore-link">
+                        <a href="#"
+                            class="text-decoration-none text-dark rounded-3 d-flex justify-content-start align-items-center">
+                            <i class="fa-solid fa-globe pe-2"></i>
+                            Explore Stories
+                        </a>
+                    </div>
+
+                    <div class="position-relative w-100" style="max-width: 580px; height: 381px;">
+                        <img src="img/sila.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="story">
+
+                        <!-- overlay داكن -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                        <!-- النصوص في المنتصف -->
+                        <div
+                            class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white text-center">
+                            <p class="theexplore mb-1">Explore stories</p>
+                            <a href="silaStory.html" class="text-decoration-none text-white stories-titels mb-0">
+                                Baby Sila Al-Faseeh
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script>
+    // السهم الأيمن يذهب للصفحة التالية
+    document.getElementById("nextBtn").addEventListener("click", function () {
+        window.location.href = "silaStory.html"; // 
+    });
+
+    // السهم الأيسر يذهب للصفحة السابقة
+    document.getElementById("prevBtn").addEventListener("click", function () {
+        window.location.href = "madiStory.html";
+    });
+</script>
+
+</html>

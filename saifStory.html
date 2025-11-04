@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+
+
+    <!-- سلايدر القصص  -->
+    <section class="large-stories">
+        <div class="container-fluid p-0">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style=" 
+                        background-image: url('img/Saif.jpg'); 
+                        background-size: cover; 
+                        background-position: center 90%; 
+                        background-repeat: no-repeat;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+                        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+                            <p class="stories-titels">Saif Abu Warda</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- سهم يسار  -->
+                <div id="prevBtn" class="carousel-control-prev" style="cursor: pointer;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </div>
+
+                <!-- سهم يمين -->
+                <div id="nextBtn" class="carousel-control-next" style="cursor: pointer;">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </div>
+            </div>
+            <div class="thestory">
+                <p class="d-flex justify-content-center align-items-center text-start story-padding story-text">The
+                    Story of Saif Abu Warda
+                    “Saif Abu Warda: 28 Days Battling Guillain-Barré Syndrome”
+                    On a white hospital bed in the intensive care unit lies a motionless child. His limbs are paralyzed
+                    — except for his left hand, which he can still move slightly. His chest rises and falls slowly, his
+                    breathing sustained by a ventilator that has accompanied him for twenty-eight days.
+                    Silent tears stream down the face of six-year-old Saif Abu Warda, who is suffering from
+                    Guillain-Barré Syndrome. On this day, his mother was late arriving at the hospital at her usual time
+                    to bring him food. Not knowing why, the little boy — too young to understand delays or explanations
+                    — had only his tears to express his hunger, occasionally lifting his left hand to point weakly
+                    toward his mouth.
+                    The nurse understood what the child was asking for, but with the worsening famine in Gaza and the
+                    severe shortages of medicine and food, the hospital could only provide care and services within its
+                    limited capacity. Families were responsible for bringing food for their patients.
+                    For 28 days, the child has lain in the intensive care unit of Al-Rantisi Hospital in Gaza City,
+                    breathing through a ventilator. The illness has caused paralysis in his right arm and left leg,
+                    along with a complete loss of muscle tone, making his response to treatment slow and recovery far
+                    more difficult compared to other conditions.
+                    His mother did not take long to arrive. As soon as she entered, she wiped her son’s tears and began
+                    feeding him blended food through a syringe connected to a tube in his body. Although the little boy
+                    gestured for his mother to feed him by mouth, his condition did not allow it — he had undergone a
+                    surgical procedure to open a breathing passage in his neck.
+                    A Late Arrival
+                    Under heavy artillery fire and the buzzing of Israeli drones (quadcopters), Abu Warda — the mother —
+                    left her home in the Jabalia al-Nazla area, north of Gaza City, which has been under continuous
+                    bombardment, and made her way toward the hospital.
+                    While feeding her child, she told Palestine Online: “It was extremely dangerous to move. On my way,
+                    I saw many martyrs lying on the road. The shelling was intense, but I passed through the explosions
+                    for the sake of my child.”
+                    In addition to the perilous journey, Abu Warda had to wait for the solar panels to generate enough
+                    power to blend food for her son — a delay that cost her precious time. Even obtaining the food
+                    itself was no easy task for the family, amid severe shortages and skyrocketing prices. Feeding a
+                    malnourished child had become a daily struggle of survival.
+                    About a month ago, the child had been perfectly healthy, living his days like any other child. But
+                    one night, after going to sleep, he woke up with a high fever, severe headache, and dizziness. He
+                    collapsed to the ground, struggling to breathe. After being rushed to the hospital, he was diagnosed
+                    with Guillain-Barré Syndrome.
+                </p>
+                <hr>
+
+                <div class="sec-m px-3 mb-5">
+                    <div class="gap-2 pb-3 mt-4 explore-link">
+                        <a href="#"
+                            class="text-decoration-none text-dark rounded-3 d-flex justify-content-start align-items-center">
+                            <i class="fa-solid fa-globe pe-2"></i>
+                            Explore Stories
+                        </a>
+                    </div>
+
+                    <div class="position-relative w-100" style="max-width: 580px; height: 381px;">
+                        <img src="img/eman.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="story">
+
+                        <!-- overlay داكن -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                        <!-- النصوص في المنتصف -->
+                        <div
+                            class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white text-center">
+                            <p class="theexplore mb-1">Explore stories</p>
+                            <a href="emanStory.html" class="text-decoration-none text-white stories-titels mb-0 px-2">
+                                Eman Al-Hosary
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script>
+    // السهم الأيمن يذهب للصفحة التالية
+    document.getElementById("nextBtn").addEventListener("click", function () {
+        window.location.href = "emanStory.html"; // 
+    });
+
+    // السهم الأيسر يذهب للصفحة السابقة
+    document.getElementById("prevBtn").addEventListener("click", function () {
+        window.location.href = "shaabanStory.html";
+    });
+</script>
+
+</html>

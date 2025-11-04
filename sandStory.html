@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+
+
+    <!-- سلايدر القصص  -->
+    <section class="large-stories">
+        <div class="container-fluid p-0">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style=" 
+                        background-image: url('img/sand.jpg'); 
+                        background-size: cover; 
+                        background-position: center 10%; 
+                        background-repeat: no-repeat;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+                        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+                            <p class="stories-titels">Sand Bulbul</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- سهم يسار  -->
+                <div id="prevBtn" class="carousel-control-prev" style="cursor: pointer;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </div>
+
+                <!-- سهم يمين -->
+                <div id="nextBtn" class="carousel-control-next" style="cursor: pointer;">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </div>
+            </div>
+            <div class="thestory">
+                <p class="d-flex justify-content-center align-items-center text-start story-padding story-text">"The
+                    story of the infant Sand Bulbul"
+                    "He remained alone for an entire night under the bombardment and returned to his mother's arms
+                    alive. The infant Sand Bulbul — a voice that broke through from beneath the rubble and death to
+                    embrace life."
+                    His faint cry cracked through from beneath the rubble, slipping between the crushed stones and
+                    collapsed ceilings — the infant Sand Bulbul clung to life.
+                    Three missiles fell upon him when the Israeli bombardment struck the “Dar Al-Arqam” school shelter
+                    in Gaza City’s Al-Tuffah neighborhood the first time. Then five more missiles rained down, turning
+                    the shelter into a mound of debris.
+                    He spent an entire night beneath it — still sitting on the small tricycle he had been playing on
+                    before the strike — in a miracle that revealed divine care and power.
+                    Alone, far from the warmth of his mother’s embrace, she burned with anxiety above while he endured
+                    the horrors of darkness, cold, and the endless explosions that wiped out every sign of life — except
+                    for his heart, which kept beating.
+                    While the family was preparing his shroud after countless desperate attempts to find him, believing
+                    he had vanished or been hurled far away by the force of the blasts, Sand was still there — alive
+                    beneath the ruins.
+                    The entire family spread out, searching tirelessly through the rubble, across neighbors’ homes, and
+                    in the nearby streets — beneath every stone and corner. They searched every inch of the place until
+                    despair began to creep into their hearts.
+                    But his mother’s heart refused to accept that fate. She insisted that her baby was still alive,
+                    urging her sons to keep looking. She feared he might be hungry, thirsty, or cold, pleading with them
+                    to bring him back into her arms.
+                    At that moment, her request seemed almost impossible to her sons — a desperate question lingered in
+                    the air:
+                    "Did you find him... as remains of a child? A martyr? Or alive?"
+                    After long hours of searching every corner of the destroyed “Dar Al-Arqam” school in Gaza City’s
+                    Al-Tuffah neighborhood, Malek Hassouna, the baby’s uncle, called out to his friend Musab Al-Dadda,
+                    who was also searching for his own sister among the western ruins of the site.
+                    When Musab told him he hadn’t found any child, Hassouna turned away, tears escaping his eyes. He
+                    began walking back toward his nearby home, his last hope fading that the baby could still be alive.
+                    But he had taken only a few dozen steps when a faint sound pierced the silence — the cry of a child
+                    seeping from beneath the stones on which Musab and his friend stood.
+                    Musab bent down, pressing his ear against the nearest spot in the rubble, straining to listen. The
+                    sound echoed again — a baby’s cry.
+                    Stunned, he turned to his friend, eyes wide:
+                    "It sounds like… a child is alive?!"
+                    His friend, equally shocked, replied in disbelief:
+                    "What did you say?!"
+                    Back in his mother’s arms at home, the infant Sand — not yet a year old — now plays on a small chair
+                    in his family’s house next to the school, unaware of the horrors he lived through and miraculously
+                    survived.
+                    His uncle Malek, sitting beside him, describes it as “a miracle that revealed the power of God.”
+                    Malek recalls, “The bombing was massive, bodies were scattered everywhere, and chaos spread amid the
+                    fear of another strike. I managed to get my sister and her children out — they were injured — but in
+                    the chaos, we lost baby Sand.”
+                    A tone of joy rests upon his lips, lighting up his face. “We had counted him among the martyrs after
+                    losing all hope of finding him,” says his uncle. “But the next morning, we renewed the search and
+                    suddenly heard the faint cry of a little child. We dug and found him trapped between two collapsed
+                    ceilings, covered in dust and rubble. I carried him back to his mother — it was an overwhelming
+                    moment of joy. She embraced him tightly. We washed him, changed his clothes, and fed him, after a
+                    whole night he had spent amid the cold and destruction, surviving repeated bombardments.”
+                    Beside him sits Islam Bulbul, the twelve-year-old sister, gently rocking baby Sand on her lap while
+                    waiting for their mother to return. She coos at him despite the pain piercing through her wounded
+                    head and body. “When the first bombing happened, dust filled every corner of the school, bodies and
+                    limbs were flying,” she recalls. “I was injured. I looked at my mother — she was wounded and had
+                    burns across her back. I ran outside screaming for help. People came and took me to the hospital. I
+                    didn’t see my brothers or my father then.”
+                    The grandmother now cradles the baby in her arms, playing with him and preparing his food. She takes
+                    a deep breath, heavy with the sorrow of what the family endured — the long search, the sleepless
+                    night, and the waiting. “We thought we had lost him, that he had become a martyr,” she says softly.
+                    “But in the morning, his uncle heard a child’s cry during the search — it was him. Everyone shouted
+                    ‘Allahu Akbar’ and thanked God that he had come back alive.”
+                    The baby survived death by a miracle, protected by divine care. His father now lies in intensive
+                    care in critical condition, while his other sister is injured. His mother moves between home and
+                    hospital, struggling with her own wounds that keep her from caring for him — after a full day he had
+                    spent away from her in unimaginable hardship.
+                    The grandmother hopes the wounded will recover, the family will be reunited, and the child will once
+                    again grow up in the warmth of his parents and home.
+                </p>
+                <hr>
+
+                <div class="sec-m px-3 mb-5">
+                    <div class="gap-2 pb-3 mt-4 explore-link">
+                        <a href="#"
+                            class="text-decoration-none text-dark rounded-3 d-flex justify-content-start align-items-center">
+                            <i class="fa-solid fa-globe pe-2"></i>
+                            Explore Stories
+                        </a>
+                    </div>
+
+                    <div class="position-relative w-100" style="max-width: 580px; height: 381px;">
+                        <img src="img/unrwa.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="story">
+
+                        <!-- overlay داكن -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                        <!-- النصوص في المنتصف -->
+                        <div
+                            class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white text-center">
+                            <p class="theexplore mb-1">Explore stories</p>
+                            <a href="unrwaStory.html" class="text-decoration-none text-white stories-titels mb-0">
+                                The Story of the UNRWA Clinic
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script>
+    // السهم الأيمن يذهب للصفحة التالية
+    document.getElementById("nextBtn").addEventListener("click", function () {
+        window.location.href = "unrwaStory.html"; // 
+    });
+
+    // السهم الأيسر يذهب للصفحة السابقة
+    document.getElementById("prevBtn").addEventListener("click", function () {
+        window.location.href = "mowaddadStory.html";
+    });
+</script>
+
+</html>

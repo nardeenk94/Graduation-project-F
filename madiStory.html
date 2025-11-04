@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+
+
+    <!-- سلايدر القصص  -->
+    <section class="large-stories">
+        <div class="container-fluid p-0">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style=" 
+                        background-image: url('img/madi.jpg'); 
+                        background-size: cover; 
+                        background-position: center 40%; 
+                        background-repeat: no-repeat;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+                        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+                            <p class="stories-titels">Al-Madi Family</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- سهم يسار  -->
+                <div id="prevBtn" class="carousel-control-prev" style="cursor: pointer;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </div>
+
+                <!-- سهم يمين -->
+                <div id="nextBtn" class="carousel-control-next" style="cursor: pointer;">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </div>
+            </div>
+            <div class="thestory">
+                <p class="d-flex justify-content-center align-items-center text-start story-padding story-text">"The
+                    Story of the Al-Madi Family"
+                    The newlyweds wore burial shrouds instead of wedding suits
+                    The Story of the Al-Madi Family: 25 Martyrs and Joy Turned into Mourning!
+                    The names of the wedding guests were printed on invitation cards for the ceremony scheduled on
+                    October 19, 2023. The bride, Rahaf Suhail Madi, had prepared herself to leave her family home.
+                    Everything was arranged — her wedding dress, the henna night planned for the 12th of the same month,
+                    and her luggage, ready to be moved to her new home with the groom.
+                    This long-awaited celebration was not the only one in the family. Two of Rahaf’s cousins, brothers
+                    Ahmed and Mohammed Abdel Rahman Madi, were also preparing for their weddings on November 7, with
+                    their apartments furnished, invitations printed, and the wedding hall booked. The family was
+                    joyfully anticipating three consecutive weddings, where songs and ululations would fill the air,
+                    marking the first weddings among the young men of the Madi family.
+                    However, with the outbreak of the genocidal war on October 7, everything changed. As the artillery
+                    shelling and fire belts intensified across Gaza City — especially in the Zaytoun neighborhood, where
+                    the family lived — the Madi family, consisting of the grandmother, five brothers with their wives
+                    and children, and a married sister who joined them, were forced to flee to Deir al-Balah in central
+                    Gaza.
+                    More than 25 people lived together in a two-story house, along with other displaced families. They
+                    shared everything — food, shelter, and sorrow — united by bonds of affection and kinship that
+                    remained their only solace after their homes, memories, and dreams were destroyed. Their three
+                    upcoming weddings had been replaced by a cruel reality of survival.
+                    October 19 arrived, but Rahaf and her fiancé Sobhi, who had fled with her family, never celebrated.
+                    Their small apartment remained silent, waiting for the joy that never came. Meanwhile, Israeli tanks
+                    advanced toward their home in Zaytoun, reaching the carefully packed wedding bags Rahaf had chosen
+                    with her mother. The tanks crushed the family’s memories, tore through the house’s pillars, and
+                    buried Rahaf’s bridal belongings beneath the rubble.
+                    On the afternoon of December 5, 2023, grandmother Amira prepared what would be the family’s last
+                    lunch. Her sons — Abdel Rahman, Ahmed, and Mohammed — gathered around the meal with their children
+                    and sister Halima, who had also fled with them. Upstairs, Suhail’s wife, Rahaf’s mother, was sitting
+                    with women from other displaced families renting the upper floor. She left the gathering to prepare
+                    lunch for her husband, who was fixing his car beside the house, standing with his only son Khalil
+                    and Rahaf’s fiancé Sobhi. Nearby, Rahaf and her sisters Reem, Hala, and Lama were helping their
+                    mother, while her youngest daughter Lana (9 years old) asked permission to go downstairs to play
+                    with her cousins.
+                    Moments later, fate drew a devastating line between life and death. An Israeli missile weighing one
+                    ton struck the house, reducing the two-story building to rubble and covering the sky with smoke and
+                    dust.
+                    “I flew through the air and found myself in the street with my daughters, who suffered multiple
+                    fractures,” recounted Sabrine Madi to Palestine Online, describing how her family’s joyous
+                    celebrations turned into funerals, as the grooms wore shrouds instead of wedding suits.
+                    The Israeli occupation uprooted the Madi family tree from its roots, killing most of its members.
+                    Twenty-five people from the family were martyred, along with around twenty others from displaced
+                    families who had sought shelter in the same building. In total, about 45 people were killed in a
+                    single strike.
+                    Only a few survived — Suhail Madi, his wife Sabrine, and their daughters Rahaf and Lama, who
+                    suffered fractures in their pelvis and face. Their other daughters, Reem and Hala, also survived,
+                    while their youngest, Lana, was killed. Their son Khalil survived with a broken leg, and Rahaf’s
+                    fiancé was severely injured in the head and abdomen. Four of Suhail’s nephews also survived and are
+                    now under his care, having lost their parents and siblings. These children emerged from the rubble
+                    to continue life without a family, without parents — their small bodies marked by fractures and
+                    wounds.
+                    Mahmoud Abdel Rahman Madi, nine years old, survived but lost seven members of his immediate family.
+                    He carries the name of his father, who had been preparing for the weddings of his sons Ahmed and
+                    Mohammed, both of whom were killed with him — their joy turned into mourning, and the Israeli
+                    bombardment ended their long-awaited celebrations before they began.
+                    Abdel Rahman Mohammed Madi (18) was left paralyzed after a spinal injury, now confined to a
+                    wheelchair and alone after losing eight family members. He requires long-term medical and
+                    psychological care. His brother Khalil (2½ years old) survived, but too young to grasp what happened
+                    — he still believes his parents and sisters Taleen, Tala, and Sham, who were killed in the massacre,
+                    will return to him someday.
+                    Among the martyrs were Amir Madi and his wife, newlyweds who had celebrated their marriage only
+                    three months earlier. The family had shared joyful days at their wedding and was eagerly awaiting
+                    three more weddings in October and November — none of which would ever take place due to the
+                    devastating war.
+                    The grandmother, Amira, the elderly matriarch who gathered her children under her wings of warmth
+                    and love after their father’s death, was also killed. Instead of wearing her traditional Palestinian
+                    dress shining with joy at her grandchildren’s weddings — Mohammed, Ahmed, and Rahaf — she wore the
+                    white shroud, just like her martyred grandchildren. Her daughter Halima and her children were also
+                    killed, despite seeking refuge in Deir al-Balah, which the occupation had falsely declared a “safe
+                    zone.”
+                    After the massacre, neighbors and relatives helped clear the rubble for hours. Suhail Madi, the only
+                    surviving brother, managed to recover the bodies of his mother Amira, his brothers Abdel Rahman,
+                    Mohammed, Ahmed, Amir, his sister Halima, his daughter Lana, and his nephews and nieces. He stood
+                    before 25 bodies, leading their funeral prayer — a heartbreaking moment for a man who had shared a
+                    joyful and united life with his brothers before the war, endured hardship with them during it, and
+                    now found himself alone, continuing the journey of displacement without them. He was left with only
+                    a few children — the remnants of an entire family — to raise.
+                    Suhail lost his daughter Lana, and his family was torn apart. His wife Sabrine traveled to the
+                    United Arab Emirates to treat their daughter Lama, while his daughter Rahaf, the bride who was to be
+                    married on October 19, is now recovering from her injuries in Egypt. “Since the massacre,” says
+                    Sabrine, “we have not been together in one place.”
+                    She adds, her voice heavy with grief:
+                    “There are no words to describe the pain of loss that struck our family. When the faces you used to
+                    see every morning are gone, you find yourself staring at old photos and memories on your phone,
+                    drinking the bitterness of grief over and over. You wish it were a nightmare you could wake from —
+                    but it’s a harsh reality, one where you must keep living with only a few survivors of your once-big
+                    family.”
+                    She pauses, remembering the days before the tragedy:
+                    “On October 7, we were preparing to distribute the henna invitations. Everything was ready — the
+                    names, the decorations, the hall booking. But all the weddings ended before they began. Those we
+                    were preparing to celebrate with are now martyrs.”
+                    Describing their close family life, she says:
+                    “We lived like any ordinary family — gathering during holidays, all under one roof. Because of how
+                    close they were, the brothers insisted on fleeing together to the same house in Deir al-Balah.”
+                    Suhail, now the only surviving brother, works with the Civil Affairs Authority. His martyred brother
+                    Abdel Rahman was a farmer since childhood, Mohammed was a driver, Ahmed worked for Palestine
+                    Telecommunications Company, and the youngest, Amir, sold clothes.
+                    Sabrine recalls the day of the massacre as if it were happening again:
+                    “We were so happy that morning. Everyone gathered for lunch. Then, suddenly, without warning, an
+                    Israeli missile struck. I didn’t see anything — I just felt myself thrown into the air. When I woke
+                    up, most of my husband’s family was gone. We couldn’t even find any remains of my daughter Lana, our
+                    family’s little butterfly.”
+                    Eid al-Adha now passes heavily on Sabrine’s heart and her daughters’. The holiday, once filled with
+                    laughter and shared traditions, has become a reminder of loss.
+                    “We used to buy the sacrifice together, gather the children to watch, then dress them in new
+                    clothes. We’d visit each other and go to my mother-in-law’s house. Living in a rural area made us
+                    even closer as a family.”
+                    In a small video filmed as she lay on a stretcher in an ambulance, Lama (12) waved goodbye to her
+                    relatives at the Rafah crossing. After three months of treatment abroad, she is beginning to walk
+                    again. Her mother explains:
+                    “My little girl endured two wounds — first, losing her sister Lana (9), who was like her twin, and
+                    second, the pain of her pelvic fracture. She went through multiple surgeries before she could
+                    finally walk again.”
+                    Now, between the injured still recovering and the children trying to adapt to a life without their
+                    parents, the remnants of the Madi family live a life devoid of joy, warmth, and family presence.
+                    Their extended family has shrunk, their home emptied of laughter, and their loved ones reduced to
+                    faces in photo frames.
+                    The uncles, cousins, and grandmother are gone. And for Rahaf, the bride who once dreamed of her
+                    wedding day —
+                    what celebration remains after the war, when everyone she loved is gone?
+                </p>
+                <hr>
+
+                <div class="sec-m px-3 mb-5">
+                    <div class="gap-2 pb-3 mt-4 explore-link">
+                        <a href="#"
+                            class="text-decoration-none text-dark rounded-3 d-flex justify-content-start align-items-center">
+                            <i class="fa-solid fa-globe pe-2"></i>
+                            Explore Stories
+                        </a>
+                    </div>
+
+                    <div class="position-relative w-100" style="max-width: 580px; height: 381px;">
+                        <img src="img/alyan.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="story">
+
+                        <!-- overlay داكن -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                        <!-- النصوص في المنتصف -->
+                        <div
+                            class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white text-center">
+                            <p class="theexplore mb-1">Explore stories</p>
+                            <a href="alyanStory.html" class="text-decoration-none text-white stories-titels mb-0">
+                                Al-Alyan Family</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script>
+    // السهم الأيمن يذهب للصفحة التالية
+    document.getElementById("nextBtn").addEventListener("click", function () {
+        window.location.href = "alyanStory.html";
+    });
+
+    // السهم الأيسر يذهب للصفحة السابقة
+    document.getElementById("prevBtn").addEventListener("click", function () {
+        window.location.href = "emanStory.html";
+    });
+</script>
+
+</html>

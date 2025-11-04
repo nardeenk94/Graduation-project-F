@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+
+
+    <!-- سلايدر القصص  -->
+    <section class="large-stories">
+        <div class="container-fluid p-0">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style=" 
+                        background-image: url('img/mowaddad.jpg'); 
+                        background-size: cover; 
+                        background-position: center 80%; 
+                        background-repeat: no-repeat;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+                        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+                            <p class="stories-titels">Alaa Mowaddad</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- سهم يسار  -->
+                <div id="prevBtn" class="carousel-control-prev" style="cursor: pointer;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </div>
+
+                <!-- سهم يمين -->
+                <div id="nextBtn" class="carousel-control-next" style="cursor: pointer;">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </div>
+            </div>
+            <div class="thestory">
+                <p class="d-flex justify-content-center align-items-center text-start story-padding story-text">"The
+                    story of Alaa Mowaddad"
+                    "She went to her home to bring some flour, but returned in a shroud."
+                    "I'm a girl, they won't target me!"
+                    In a fleeting moment that made her forget how many women had already been killed by the occupation,
+                    Alaa Mousa Mowaddad (36) set out with her mother, her uncle’s wife, the latter’s son, and his little
+                    sister from their displacement tent in western Gaza City to their home in the Shuja’iyya
+                    neighborhood in the east. Their goal was simple — to bring back some flour from the house last week,
+                    as Gaza faces a severe flour shortage amid a devastating famine gripping its people.
+                    Although she was known among her family for being terrified of the sound of bombings and avoiding
+                    areas near Israeli troops, Alaa overcame her fears that day, determined to stop her brothers from
+                    risking their lives to go instead. She left with her hand over her heart and, as her mother later
+                    recalled, “a farewell look in her eyes — one that would never return.”
+                    The area they went to had been evacuated, drones hovered above, and artillery fire echoed
+                    constantly. “We went, not expecting it to be that terrifying,” her mother, Um Mohammad Mowaddad
+                    (55), recounted. “We managed to bring the flour. Alaa carried a bag of flour and clothes for her
+                    sister in another bag. Each of us carried a sack of flour, and we left the house in two groups. I
+                    walked ahead with her uncle’s wife, and she followed behind with the little girl — the time gap
+                    between us was enough that I didn’t see her again along the way.”
+                    A Bite Soaked in Blood
+                    When Alaa failed to arrive at the meeting point she had agreed upon with her mother, fear began to
+                    take hold of the mother’s heart. Yet her mind could only cling to one possibility — that her
+                    daughter had simply lost her way or become disoriented among the ruins of Shuja'iyya, the destroyed
+                    neighborhood.
+                    Deep down, however, she knew that was unlikely. Her daughter had grown up in those streets; she knew
+                    every inch of them, every main road by heart.
+                    With no other choice, the mother turned back to search for her. She left everything she had brought
+                    at her sister-in-law’s house and returned, helped by a young man in the area — until she finally
+                    found her daughter lying in the street, drenched in blood.
+                    Her tears now mirror the agony of that day as the memory replays before her eyes:
+                    “She was struck by a bomb fired from a drone (a quadcopter). Her cousin arrived first, then her
+                    brother. Her legs were torn apart — she was martyred instantly. We covered her body with a sheet and
+                    placed her in a neighbor’s house because the planes were still hovering. Later, we carried her away
+                    and buried her in the cemetery. We couldn’t leave her body in the street.”
+                    Recovering her body was no easy task for her brother Abdullah, who rushed to the scene when he heard
+                    the news. To him, Alaa was “a second mother.” Her cousin Shareef recounts what they lived through
+                    that day to Palestine Newspaper:
+                    “It was an enormous risk, but we were determined to honor her and give her a proper burial, no
+                    matter the cost — especially since she was a woman. When I arrived, a quadcopter drone was hovering
+                    just twelve meters above us. I ran toward where her brother and another young man were hiding behind
+                    a wall, trying to stay out of the drone’s sight. We found Alaa lying there, her body beside a sack
+                    of flour and clothes. My little sister, terrified, had run away screaming.”
+                    A Direct Target
+                    Lying lifeless in the street, beside the sack of flour she had been carrying — everything was
+                    visible to the drone and the operator controlling it from afar: a woman accompanied by a little
+                    girl, both carrying supplies to ease the hunger of their starving family amid the growing famine.
+                    Yet none of that humanity spared them from being directly targeted.
+                    In a split second, the little girl froze in terror as she saw her cousin Alaa stretched out before
+                    her, lifeless — while she herself survived with wounds and shrapnel injuries. The terrified
+                    14-year-old began to run, alone, down an empty street lined with abandoned homes, their residents
+                    displaced by the occupation. She ran toward her mother and aunt, staggering under the pain of her
+                    injuries, sometimes leaning on walls and poles to keep herself moving as the pain grew sharper and
+                    louder with every step.
+                    “Alaa was my right hand in life — she held our home together,” her mother says, tears trembling at
+                    the edge of her eyes, choking her words. “Even though she was always afraid to leave the tent
+                    because of the war and the bombing, this time she seemed to give up on herself. Before leaving, she
+                    told her sisters: ‘If I come back, then I come back.’ It was as if she knew something. Every other
+                    time I went home, one of her sisters would come with me — but not her.”
+                    Her mother can no longer count how many times their family was displaced from their home in
+                    Shuja’iyya. The family, who had refused to flee to the south, found themselves moving between
+                    relatives’ houses and shelters across the city.
+                    Alaa loved children — “she made everyone happy,” her mother says softly. Skilled in traditional
+                    Palestinian embroidery, Alaa found in her heritage a refuge, a way to reaffirm her rootedness in her
+                    identity. She embroidered the map of Palestine, the flag, and Jerusalem on her handmade pieces —
+                    necklaces, keychains, and small ornaments.
+                    “In her last days,” her mother recalls, “she made little necklaces for her nieces and nephews.”
+                    That was the last memory they have of her.
+                </p>
+                <hr>
+
+                <div class="sec-m px-3 mb-5">
+                    <div class="gap-2 pb-3 mt-4 explore-link">
+                        <a href="#"
+                            class="text-decoration-none text-dark rounded-3 d-flex justify-content-start align-items-center">
+                            <i class="fa-solid fa-globe pe-2"></i>
+                            Explore Stories
+                        </a>
+                    </div>
+
+                    <div class="position-relative w-100" style="max-width: 580px; height: 381px;">
+                        <img src="img/sand.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="story">
+
+                        <!-- overlay داكن -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                        <!-- النصوص في المنتصف -->
+                        <div
+                            class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white text-center">
+                            <p class="theexplore mb-1">Explore stories</p>
+                            <a href="sandStory.html" class="text-decoration-none text-white stories-titels mb-0">
+                                Sand Bulbul
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script>
+    // السهم الأيمن يذهب للصفحة التالية
+    document.getElementById("nextBtn").addEventListener("click", function () {
+        window.location.href = "sandStory.html"; // 
+    });
+
+    // السهم الأيسر يذهب للصفحة السابقة
+    document.getElementById("prevBtn").addEventListener("click", function () {
+        window.location.href = "arabeedStory.html";
+    });
+</script>
+
+</html>

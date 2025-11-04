@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+
+
+    <!-- سلايدر القصص  -->
+    <section class="large-stories">
+        <div class="container-fluid p-0">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style=" 
+                        background-image: url('img/unrwa.jpg'); 
+                        background-size: cover; 
+                        background-position: center 10%; 
+                        background-repeat: no-repeat;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+                        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+                            <p class="stories-titels">The Story of the UNRWA Clinic</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- سهم يسار  -->
+                <div id="prevBtn" class="carousel-control-prev" style="cursor: pointer;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </div>
+
+                <!-- سهم يمين -->
+                <div id="nextBtn" class="carousel-control-next" style="cursor: pointer;">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </div>
+            </div>
+            <div class="thestory">
+                <p class="d-flex justify-content-center align-items-center text-start story-padding story-text">"The
+                    Story of the UNRWA Clinic"
+                    “The Missiles Struck Them Just Hours Before a Holiday Celebration”
+                    The UNRWA Clinic Massacre: An Infant Beheaded, Children Consumed by Fire
+                    What was her sin? What did this little one ever do to them?!”
+                    A mother’s heart burns with the fire of loss, moments after watching an Israeli missile set her
+                    children ablaze inside the UNRWA clinic in Jabalia Refugee Camp, northern Gaza.
+                    There was no forehead left to kiss—
+                    the missile had torn off her infant daughter’s head, sparing nothing of her tiny body.
+                    Inside the courtyard of the Indonesian Hospital’s morgue, the bodies of about 22 martyrs lay side by
+                    side — 16 of them children, along with women, the elderly, and dozens of the wounded. The doctors
+                    could hardly recognize their faces; the features were gone. On one small shirt they wrote, “red
+                    blouse,” the only mark left to help families identify their loved ones. Similar notes were placed on
+                    other bodies, waiting for the mothers and the few survivors to arrive.
+                    The mother of the infant Amal Youssef Alayan, now gone with her siblings, stood torn by grief —
+                    unsure where to begin her mourning, which body to cry over first. Her screams cracked through the
+                    air, a mix of agony and guilt for not being there at that fatal moment:
+                    “My dear Anous, I wish you’d stayed with me… I wish my baby girl had remained in my arms.”
+                    She stood before the shrouded bodies of her children, touching their altered faces, tracing their
+                    small hands through the white cloth. Despair carved itself into her features, and sorrow clung to
+                    her trembling voice:
+                    “I saw the rubble covering me, I tried to lift it and stand up — then I saw the fire consuming my
+                    children’s bodies. They were all gone… my baby, born just two weeks ago — I couldn’t even find her
+                    head.”
+                    Beside her, another woman clutched one of the bodies in silent sobs, her grief too deep for sound —
+                    her embrace long and wordless, her tears the only language of loss. Nearby, a little girl choked
+                    through her tears, whispering to her father’s lifeless body:
+                    “Why didn’t you want to sleep at my place, Baba?”
+                    Blood spreads across the shrouds of the murdered children, as the eyes of their mothers overflow
+                    with grief, rage, and unbearable pain. The scene captures the utter horror of genocide.
+                    Moments earlier, a young man was seen carrying what was left of the infant’s body — lifting her
+                    headless remains with one hand, his arm drenched in her blood. With trembling rage, he shouted words
+                    meant to shatter the world’s silence:
+                    “What was her sin? What did this baby ever do?”
+                    After a deafening explosion struck the UNRWA clinic, massive flames erupted, devouring everything in
+                    their path. Displaced men and youths rushed to fight the fire, using buckets hastily filled from any
+                    available water source inside the clinic, which had no proper supply. Each person brought what they
+                    could — drinking water, wash buckets, anything — trying desperately to put out the blaze, to stop it
+                    from reaching more bodies.
+                    The massacre erased entire families from existence.
+                    The Abu Sa’da family was wiped from the civil registry:
+                    Ahmed Abu Sa’da, his wife Iman, and their children Bayan, Obaida, Bisan, and Ubada — all killed.
+                    From the Alayan family, Youssef Alayan, his wife Amani, and their children Abdullah, Anas, and the
+                    infant Amal were all martyred as well.
+                    Only ashes and blood remained — whole families gone, their names turned into whispers beneath the
+                    rubble.
+                    A bite dipped in blood before noon.
+                    The UNRWA clinic—turned into a shelter—was alive just hours earlier. Before the bombing, the Alayan
+                    family had just finished preparing breakfast after struggling to cook over an open flame.
+                    Hussein Abu Al-Eish, who lived through those final moments, recalled to Palestine Online:
+                    “It was before twelve noon. We were preparing breakfast and living a normal life. The Alayan family
+                    finished eating before me, shared some of their food with us, then went back into their shelter
+                    room. I stayed behind tending the fire.”
+                    Then the bloody details returned to him in flashes:
+                    “A sudden airstrike hit, and the flames spread to nearby rooms—some only separated by sheets, since
+                    the walls had already been destroyed in previous bombings. I dropped everything and ran inside. I
+                    checked on my wife and my only son, who was asleep, and got them out. I entered the Al-Sa’da
+                    family’s room—there was nothing left of them. They were wiped from existence.”
+                    As fire devoured room after room, a woman’s scream broke through the chaos:
+                    “My daughter Amal, she’s only two weeks old—save her!”
+                    Abu Al-Eish grabbed whatever water he could find—buckets meant for drinking—and threw it on the
+                    flames. Neighbors joined in, bringing every drop of water from their tents and rooms. They managed
+                    to pull out the headless infant and other children burned alive.
+                    “Each scene was worse than the one before,” he said. “A baby without a head. A woman burning alive,
+                    rolling in flames. Children charred. It felt like scenes from the Day of Judgment.”
+                    He inhaled deeply, trying to recall the life that had existed before the massacre:
+                    “We used to try to make the children happy—organizing small parties, blowing balloons, giving them
+                    toys for Eid. That day, we were planning another celebration... but instead, we held a funeral.”
+                    On the second floor of the clinic, the walls were blackened, the children’s toys burned, their
+                    clothes charred, and their blood and body parts scattered across the rooms—silent witnesses to the
+                    massacre of childhood dreams.
+                    Despite starvation and siege, there had been a fragile form of life.
+                    “The children lived a partial joy,” Abu Al-Eish said wistfully.
+                    Among the 150 families sheltering there, the cries of baby Amal were now silent.
+                    “Her mother used to bring her to my room so she could rest in peace and warmth away from the noise.
+                    For two weeks she lived in calm. I never imagined she’d leave the world this way—without a head.”
+                    He ended his account with a shattered sigh, one that seemed to come from the deepest part of his
+                    soul.
+                    From another corner of the scene, Hossam Shalail told Palestine Online:
+                    “The displaced people heard one explosion, but there were actually two simultaneous strikes from
+                    different directions, which caused this massacre. When we arrived, we found a wall that had fallen
+                    over some people—it protected them from the fire. We rescued them. Water was scarce, and the flames
+                    were huge, so we used blankets, buckets, anything to extinguish it.”
+                    In shock, he struggled to describe what he saw:
+                    “There was panic and chaos. Women and children crying. Fire everywhere. Torn and scattered body
+                    parts… The horror was beyond words.”
+                    That Eid, families at the shelter had tried to bring joy to their children—simple celebrations over
+                    three days to lift their spirits and distract them from the war. But the missiles that struck spared
+                    no one, turning laughter into ash.
+                    The targeted UNRWA clinic had once been a main health center, serving the camp’s residents. During
+                    the war, it became a shelter for displaced families, believed to be a safe place—until that illusion
+                    was shattered.
+                    On April 2, 2025, it became the site of one of the war’s bloodiest massacres, another chapter in the
+                    story of a people who sought refuge—and found fire.
+                </p>
+                <hr>
+
+                <div class="sec-m px-3 mb-5">
+                    <div class="gap-2 pb-3 mt-4 explore-link">
+                        <a href="#"
+                            class="text-decoration-none text-dark rounded-3 d-flex justify-content-start align-items-center">
+                            <i class="fa-solid fa-globe pe-2"></i>
+                            Explore Stories
+                        </a>
+                    </div>
+
+                    <div class="position-relative w-100" style="max-width: 580px; height: 381px;">
+                        <img src="img/FiveJournalists.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;"
+                            alt="story">
+
+                        <!-- overlay داكن -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                        <!-- النصوص في المنتصف -->
+                        <div
+                            class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white text-center">
+                            <p class="theexplore mb-1">Explore stories</p>
+                            <a href="five-journalistsStory.html"
+                                class="text-decoration-none text-white stories-titels mb-0 px-2">
+                                The Story of Five Journalists from the Gaza Strip
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script>
+    // السهم الأيمن يذهب للصفحة التالية
+    document.getElementById("nextBtn").addEventListener("click", function () {
+        window.location.href = "five-journalistsStory.html"; // 
+    });
+
+    // السهم الأيسر يذهب للصفحة السابقة
+    document.getElementById("prevBtn").addEventListener("click", function () {
+        window.location.href = "sandStory.html";
+    });
+</script>
+
+</html>

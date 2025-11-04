@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color active " aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip
+                                        </a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+    <section class="sign-logSec">
+        <div class="container-fluid ">
+            <div class="around-border">
+                <div class="row gap-0 ">
+                    <div
+                        class="col-lg-5 col-md-12 left-panel d-flex align-items-center justify-content-center p-2 flex-column text-center">
+                        <div class="circle">
+                            <img src="img/logo f.png" alt="logo">
+                        </div>
+                    </div>
+                    <div class="col-lg-7 col-md-12 right-panel d-flex justify-content-center align-items-center p-4">
+                        <div class="form-side">
+                            <img src="img/logo f.png" alt="logo" style="width: 81px; height: 46px;">
+                            <p class="form-titel">Create account</p>
+                            <p class="form-caption">Start your journey with Voices Of Gaza</p>
+                            <form>
+
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName">First name</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                    <div class="col-md-6 mt-3 mt-md-0">
+                                        <label for="LastName">Last name</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label for="emailOrPhone">Email or phone number</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                    <div class="col-md-6 mt-3 mt-md-0">
+                                        <label for="date">Date of birth (MM/DD/YY)</label>
+                                        <input type="text" class="form-control" id="date" name="date">
+                                    </div>
+                                </div>
+
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label for="password">Password</label>
+                                        <input type="password" id="password" class="form-control">
+
+                                    </div>
+                                    <div class="col-md-6 mt-3 mt-md-0">
+                                        <label for="confirmPassword">Confirm password</label>
+                                        <input type="password" id="confirmPassword" class="form-control">
+                                    </div>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                    <label class="form-check-label" for="checkDefault">
+                                        Remember me
+                                    </label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="checkChecked">
+                                    <label class="form-check-label" for="checkChecked">
+                                        I agree to all the <span class="form-red">Terms</span> and
+                                        <span class="form-red"> Privacy policy </span>
+                                    </label>
+                                </div>
+
+                                <div class="row mb-3 mt-4 gap-1">
+                                    <div class="col-12 col-md-auto mb-2 mb-md-0">
+                                        <a href="#"
+                                            class="text-decoration-none text-white sign-logBtn rounded-1 text-center">Create
+                                            account
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-auto">
+                                        <a href="#"
+                                            class="text-decoration-none text-white google-btn rounded-1  text-center">
+                                            <img src="img/googel sign.png" alt="googel icon"
+                                                style="width: 20px; height: 20px;" class="me-2">
+                                            Sign-in with Google
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex justify-content-center align-items-center mt-4">
+                                    <small>Don’t have an account? <span><a href="loginPage.html"
+                                                class="text-decoration-none form-red">Log In</a>
+                                        </span>
+                                    </small>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- footer  -->
+    <footer>
+        <div class="container-fluid p-0">
+            <div class="footer-background ">
+                <div class="p-4">
+                    <div class="footer-content d-flex justify-content-start footer-padding  flex-column text-white ">
+                        <a class="navbar-brand text-white pb-3 pt-3" href="#">
+                            <img src="img/logo f.png" alt="logo" style="width:125px; height:76px;">
+                        </a>
+                        <p class="footer-p"> "A digital platform that documents the stories and struggles of the people
+                            of Gaza —
+                            through voice, image,
+                            and
+                            word — to remain a witness to the truth."</p>
+                        <div class="row mt-5 mobile-flex">
+                            <div class="col-6 ">
+                                <div class="row gap-sm-5 list-flex">
+                                    <div class="col-2">
+                                        <a href="#" class="d-block mb-3 text-decoration-none text-white">About</a>
+                                        <a href="#" class="d-block mb-3 text-decoration-none text-white">Stories</a>
+                                        <a href="#" class="d-block mb-3 text-decoration-none text-white">Videos</a>
+                                        <a href="#" class="d-block mb-3 text-decoration-none text-white">Gallery</a>
+                                    </div>
+                                    <div class="col-2">
+                                        <a href="#" class="d-block mb-3 text-decoration-none text-white">Content</a>
+                                        <a href="share story.html"
+                                            class="d-block mb-3 text-decoration-none text-white">News</a>
+                                        <a href="donate.html"
+                                            class="d-block mb-3 text-decoration-none text-white">Donate</a>
+                                        <a href="#" class="d-block mb-3 text-decoration-none text-white">Contact</a>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col-6">
+                                <p>Follow Us Today</p>
+                                <div class="d-flex gap-2 mb-3 follow">
+                                    <a href="#">
+                                        <img src="img/skill-icons_instagram.png" alt="" width="24px" height="24px">
+                                    </a>
+                                    <a href="#">
+                                        <img src="img/logos_facebook.png" alt="" width="24px" height="24px">
+                                    </a>
+                                    <a href="#">
+                                        <img src="img/streamline-logos_x-twitter-logo-block.png" alt="" width="24px"
+                                            height="24px">
+                                    </a>
+                                    <a href="#">
+                                        <img src="img/skill-icons_linkedin.png" alt="" width="24px" height="24px">
+                                    </a>
+                                </div>
+                                <div class="d-flex justify-content-start gap-2 pb-5 mt-4 footer-btns">
+                                    <a href="sharePage.html"
+                                        class="text-decoration-none footer-share text-white rounded-3 d-flex justify-content-center align-items-center">
+                                        <i class="bi bi-plus-circle pe-2" width="30px" height="30px"></i>
+                                        Share your story
+                                    </a>
+                                    <a href="donatePage.html"
+                                        class="text-decoration-none footer-donate text-white rounded-3 d-flex justify-content-center align-items-center">
+                                        <i class="fa-solid fa-circle-dollar-to-slot pe-2" width="30px"
+                                            height="30px"></i>
+                                        Donate
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="copyright d-flex justify-content-center gap-3">
+                    <i class="bi bi-c-circle text-white"></i>
+                    <p class="text-white"> 2025 Memory of Resilience. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voices Of Gaza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+
+
+    <!-- سلايدر القصص  -->
+    <section class="large-stories">
+        <div class="container-fluid p-0">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" style=" 
+                        background-image: url('img/arabeed.jpg'); 
+                        background-size: cover; 
+                        background-position: center 80%; 
+                        background-repeat: no-repeat;">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+                        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+                            <p class="stories-titels">Alaa al-Arabeed</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- سهم يسار  -->
+                <div id="prevBtn" class="carousel-control-prev" style="cursor: pointer;">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </div>
+
+                <!-- سهم يمين -->
+                <div id="nextBtn" class="carousel-control-next" style="cursor: pointer;">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </div>
+            </div>
+            <div class="thestory">
+                <p class="d-flex justify-content-center align-items-center text-start story-padding story-text">The
+                    Story of Alaa al-Arabeed
+                    “Mira Never Blew Out Her Birthday Candle”
+                    Alaa al-Arabeed – the sole survivor who missed the final farewell to her daughters and husband
+                    "Your daughter is injured, not martyred."
+                    The doctor’s words were not enough to bring relief to Hajj Mahmoud al-Arabeed’s heart—nor to help
+                    him breathe as he searched among the morgues of martyrs. In that unbearable moment, he stumbled upon
+                    the bodies of his four granddaughters and their father. His heart broke, his tears fell
+                    uncontrollably, and he sat among their lifeless bodies until morning—keeping to himself the crushing
+                    weight of the tragedy.
+                    While doctors operated on his daughter Alaa, the only survivor of the massacre that took place at
+                    dawn on Tuesday after the Israeli bombing of Al-Andalusia Tower in western Gaza City, her father
+                    carried the bodies of his son and granddaughters—dressed not in their long-awaited Eid clothes, but
+                    in white shrouds. They had waited eagerly for a joy denied to the children of Gaza, hoping to feel
+                    the happiness stolen by a war that took every smile and extinguished every dream of a life without
+                    death.
+                    At the cemetery, tears never stopped streaming from the eyes of the grieving grandfather, known as
+                    Abu Muhammad. Standing before the bodies of his granddaughters—Maha (12), Mira (10), Juana (8), and
+                    Lian (4)—and their father, Mahmoud Basem al-Arabeed, he bid them a final farewell in the absence of
+                    their mother. He placed two sisters in each grave, and buried their father beside Juana and Lian.
+                    In that moment, the sweetness of memory overpowered the bitterness of grief. Before the burial,
+                    scenes from their lives flashed before his eyes—how they used to open the door for him with joy, how
+                    Lian and Juana would race to hug him first, how he would play with Maha and Mira, and how he had
+                    hidden a birthday gift for little Mira, who never got to blow out her candle.
+                    Meanwhile, in the emergency ward of Al-Shifa Hospital in Gaza City, Alaa lay unconscious—unaware of
+                    the details her family knew too well. She was battling her injuries: head, eye, and hand trauma that
+                    led to the amputation of two fingers, a stomach wound, and shrapnel in her foot. She did not yet
+                    know that the wound awaiting her when she awoke would pierce her heart far deeper than any physical
+                    pain.
+                    At 2:00 a.m., as explosions thundered across Gaza and news spread of a strike on the fifth floor of
+                    Al-Andalusia Tower, her father rushed to his phone, calling her again and again. When she didn’t
+                    answer, dread filled his heart. “I went straight to the hospital,” he recalled. “I heard they had
+                    fallen from the fifth floor onto the ground next door. I searched for her among the martyrs but
+                    couldn’t find her, so I went to register her as one. The doctor stopped me and said: ‘She’s injured,
+                    not martyred.’ Even with that, I was overwhelmed with pain—for my granddaughters and their father
+                    who were gone.”
+                    He spoke to Falasteen newspaper as he stood several meters away from his daughter’s bed—so she
+                    wouldn’t overhear.
+                    At sunrise, he returned to the site of the massacre. There he found his daughter’s mattress on the
+                    ground—perhaps the reason she survived, as she had fallen on it. Nearby, the bloodstains of his
+                    granddaughters marked the earth that had embraced them. “It’s God’s will,” he said quietly. “He
+                    destined her to live—and that mattress was her means of survival.”
+                    Speaking of the farewell he couldn’t share with his daughter, his voice trembled with pain and
+                    restraint:
+                    “It’s unbearable for a mother to miss such a moment. But my daughter’s condition doesn’t allow her
+                    to move. I was afraid to tell her the truth—it might break her. Now I’m waiting for her to improve
+                    before I tell her what happened. When she woke up from anesthesia, I told her her daughters are at
+                    our house. That’s all I can think about now—how will I tell her? What words can I possibly use?”
+                    These questions haunt his thoughts as he keeps vigil by her bedside. Glancing toward her frail body,
+                    he continued:
+                    “When she wakes up, she asks about her daughters, and I tell her they’re home. She drifts in and out
+                    of sleep. Sadly, there’s not enough treatment available—she lies on a bed in a crowded hall,
+                    separated from others by thin curtains. But this is all we have… these are our means.”
+                    Martyrdom and Birthday
+                    The family had been preparing to celebrate little Mira’s birthday on March 18—a date now etched in
+                    memory as both her birthday and the day of her death. The joy that was meant to fill her mother’s
+                    heart has turned into eternal sorrow.
+                    When Alaa’s father recalled his daughter’s excitement for that day, tears overtook him.
+                    “She invited me to Mira’s birthday,” he said. “I told her I’d come. I never imagined I would instead
+                    be the one to wrap her in a shroud and carry her to her grave with my own hands. Those were moments
+                    beyond pain—unimaginable, indescribable… like living a nightmare I can’t wake from.”
+                    The small family had been bound by love, living peacefully together in a warm, affectionate home.
+                    They spent their days in the spirit of Ramadan, eagerly awaiting Eid, hoping the war would end and
+                    the rivers of blood would stop flowing.
+                    “My daughter was deeply devoted to her girls,” Abu Muhammad said softly. “She dedicated her life to
+                    teaching and raising them with care. Their father was a kind, honorable man—a loving husband and
+                    father. Their life together was beautiful.”
+                    His voice faltered, heavy with sorrow.
+                    Just days before the massacre, Abu Muhammad had visited their home when his daughter invited him for
+                    an iftar meal. He recalled with bitter irony the words he said then:
+                    “I told her that if conditions improved and the crossings opened, I’d come for iftar. But for now, I
+                    knew she could barely meet her family’s needs.”
+                    Now, instead of joining them for a family meal, he visits their graves—carrying in his heart the
+                    memory of Alaa, the mother who survived, and the silence of her four daughters who never got to blow
+                    out their birthday candles.
+                </p>
+                <hr>
+
+                <div class="sec-m px-3 mb-5">
+                    <div class="gap-2 pb-3 mt-4 explore-link">
+                        <a href="#"
+                            class="text-decoration-none text-dark rounded-3 d-flex justify-content-start align-items-center">
+                            <i class="fa-solid fa-globe pe-2"></i>
+                            Explore Stories
+                        </a>
+                    </div>
+
+                    <div class="position-relative w-100" style="max-width: 580px; height: 381px;">
+                        <img src="img/mowaddad.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;"
+                            alt="story">
+
+                        <!-- overlay داكن -->
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+                        <!-- النصوص في المنتصف -->
+                        <div
+                            class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white text-center">
+                            <p class="theexplore mb-1">Explore stories</p>
+                            <a href="mowaddadStory.html" class="text-decoration-none text-white stories-titels mb-0">
+                                Alaa Mowaddad
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script>
+    // السهم الأيمن يذهب للصفحة التالية
+    document.getElementById("nextBtn").addEventListener("click", function () {
+        window.location.href = "mowaddadStory.html"; // 
+    });
+
+    // السهم الأيسر يذهب للصفحة السابقة
+    document.getElementById("prevBtn").addEventListener("click", function () {
+        window.location.href = "malakStory.html";
+    });
+</script>
+
+</html>

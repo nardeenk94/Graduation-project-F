@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/screen.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- السكشن الأول  navbar -->
+    <!--  navbar بداية  -->
+    <nav class="navbar navbar-expand-lg p-3 gray-backgroundcolor">
+        <div class="container-fluid section-maxwidth p-3 py-4">
+            <!-- الشعار-->
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo f.png" alt="Logo" style="width:125px; height:76px;">
+            </a>
+            <!-- زر الهامبرغر للشاشات الصغيرة -->
+            <button class="navbar-toggler border-0 d-block d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="#ffffff" style="width: 30px; height: 30px">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                </svg>
+            </button>
+            <!-- القوائم بالمنتصف  -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-5 mx-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-color" aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega ">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="storiesDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Stories
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="storiesSmall.html">
+                            Stories
+                        </a>
+                        <!-- محتوى القائمة المنسدلة الكبيرة -->
+                        <div class="dropdown-menu" aria-labelledby="storiesDropdown">
+                            <div class="container-fluid">
+                                <div class="row justify-content-center dropdown-hover">
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="emanStory.html">Eman Al-Hosary</a>
+                                        <a href="madiStory.html">Al-Madi Family</a>
+                                        <a href="alyanStory.html">Al-Alyan Family</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="silaStory.html">Baby Sila Al-Faseeh</a>
+                                        <a href="salmaStory.html">Salma Al-Ajla</a>
+                                        <a href="journalistsStory.html">The story of journalists</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="jihadStory.html">Jihad Abu Amer</a>
+                                        <a href="sandStory.html">Sand Bulbul</a>
+                                        <a href="malakStory.html">Malak al-Qanoua</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="arabeedStory.html">Alaa al-Arabeed</a>
+                                        <a href="shaabanStory.html">Shaaban Al-Dalou</a>
+                                        <a href="mowaddadStory.html">Alaa Mowaddad</a>
+                                    </div>
+
+                                    <div class="col-md-2 col-sm-6 mb-2">
+                                        <a href="five-journalistsStory.html">The Story of Five Journalists from the Gaza
+                                            Strip</a>
+                                        <a href="unrwaStory.html">The Story of the UNRWA Clinic</a>
+                                        <a href="saifStory.html">Saif Abu Warda</a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-color" href="sharePage.html"> Contribute Your Story</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle d-none d-lg-block" href="#" id="aboutDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <a class="nav-link text-color d-lg-none" href="aboutSmall.html">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white">Voices Of Gaza</h4>
+                                    <p class="text-white text-center" style="max-width: 973px;">Voices of gaza is a
+                                        digital
+                                        memorial preserving the stories of those affected by
+                                        conflict. It honors the lives of children, families, journalists, doctors, and
+                                        countless others whose voices were silenced.Through these stories, we remember
+                                        their resilience and ensure their memories live on.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item text-color dropdown dropdown-mega">
+                        <a class="nav-link text-color dropdown-toggle  d-none d-lg-block" href="#" id="contentDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Contact
+                        </a>
+                        <a class="nav-link text-color  d-lg-none" href="contentSmall.html">
+                            Contact
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="contentDropdown">
+                            <div class="container-fluid">
+                                <div class=" d-flex justify-content-center align-items-center flex-column">
+                                    <h4 class="text-white"> Contact Us </h4>
+                                    <p class="text-white text-center" style="max-width: 842px;">Have a story to share?
+                                        Need more information? <br> Reach out to us via email or through our social
+                                        media
+                                        channels — we’d love to hear from you.</p>
+                                    <div>
+                                        <a href="#" class="fw-bold text-white"><i
+                                                class="bi bi-envelope text-white fw-bold pe-2"></i>Email:
+                                            info@gazamuseum.org
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+                <!--زر تسجيل الدخول وإنشاء حساب  -->
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الكبيرة  -->
+                <div class="d-none d-lg-flex gap-3">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+                <!-- ازرار تسجيل الدخول وإنشاء الحساب ظاهرة على الشاشات الصغيرة داخل زر الهامبرغر عند الضغط عليه   -->
+                <div class="d-lg-none mt-3 d-flex justify-content-center gap-2">
+                    <a href="signupPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none border-0 btn-style signup-style  text-white"
+                        type="button">
+                        Sign up
+                    </a>
+                    <a href="loginPage.html"
+                        class="d-flex align-items-center justify-content-center text-decoration-none btn-style login-style"
+                        type="button">
+                        Log in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!--  navbarنهاية  -->
+    <!-- section بداية  -->
+    <section class="donate-large position-relative" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container-fluid p-0">
+            <div
+                class="donate-img d-flex justify-content-center align-items-center text-center text-white position-relative">
+
+                <!-- النص فوق الصورة -->
+                <div class="text-content position-relative z-2">
+                    <p class="main-headings" style="max-width: 924px;">Contribute to supporting families </p>
+                    <p class="main-headings" style="max-width: 924px;">and displaced
+                        people in Gaza</p>
+                </div>
+
+                <!-- الطبقة الداكنة -->
+                <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+            </div>
+        </div>
+    </section>
+    <!-- pay section  -->
+    <section class="form mt-5" data-aos="fade-up" data-aos-duration="2000">
+        <div class="container-fluid">
+            <div class="form-border donate-center  p-5">
+                <div class="row p-2">
+                    <div class="col-6">
+                        <p class="form-label">Amount</p>
+                        <div class="row justify-content-start g-3">
+                            <div class="col-auto">
+                                <a class="price-style text-decoration-none">$50</a>
+                            </div>
+                            <div class="col-auto">
+                                <a class="price-style text-decoration-none">$70</a>
+                            </div>
+                            <div class="col-auto">
+                                <a class="price-style text-decoration-none">$100</a>
+                            </div>
+                        </div>
+                        <div class="row justify-content-start g-3 align-items-center mt-3">
+                            <div class="col-auto">
+                                <a class="price-style m-0 text-decoration-none">$200</a>
+                            </div>
+                            <div class="col-auto">
+
+                                <input type="text" class="form-control other-h" placeholder="$ other">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <p class="form-label">Select Story</p>
+                        <select class="form-select form-select-lg mb-3  " aria-label="Large select example">
+                            <option selected disabled hidden>Select Story</option>
+                            <option class="text-center dropdown-bg" value="story 1">A Bowl of Hope in the Ruins
+                            </option>
+                            <hr>
+                            <option class="text-center dropdown-bg" value="story 2">Hind Rajab and her family</option>
+                            <hr>
+                            <option class="text-center dropdown-bg" value="story 3"> Mohammed Bahar</option>
+                            <hr>
+                            <option class="text-center dropdown-bg" value="story 4"> A Night Under Bombing</option>
+                            <hr>
+                            <option class="text-center dropdown-bg" value="story 5">The Last Call</option>
+                            <hr>
+                            <option class="text-center dropdown-bg" value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row p-2">
+                    <div class="col-6">
+                        <label class="form-label ">Name</label>
+                        <input type="text" class="form-control form-control-w">
+                    </div>
+                    <div class="col-6">
+                        <label class="form-label ">Email</label>
+                        <input type="email" class="form-control form-control-w">
+                    </div>
+                </div>
+                <div class="row p-2">
+                    <div class="col-6">
+                        <label class="form-label ">Payment Method</label>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="d-flex gap-5 border rounded-3 px-lg-5 py-2">
+                        <a href="#" class="pay-option" data-target="apple">
+                            <i class="fa-brands fa-apple-pay text-dark pay-icons"></i>
+                        </a>
+                        <a href="#" class="pay-option" data-target="visa">
+                            <i class="fa-brands fa-cc-visa pay-icons visa-color"></i>
+                        </a>
+                        <a href="#" class="pay-option" data-target="paypal">
+                            <i class="fa-brands fa-cc-paypal pay-icons paypal-color"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- الأقسام التي تظهر عند الضغط -->
+                <div class="payment-section-container text-start mt-3 pay-p">
+                    <div id="apple" class="pay-section ">
+                        <p class="pay-details mb-3">Payment Details</p>
+                        <p class="pay-content">Credit Card Number</p>
+                        <img class="mb-2" src="img/solar_card.png" alt="" width="24" height="24"><br>
+                        <input class="form-control card-input" placeholder="XXXX ">
+                        <p class="pay-content m-0 mt-3">Name Of Card Holder</p>
+                        <input class="form-control mt-2 card-input p-0 pt-2" placeholder="Name as it appears on card">
+                        <div class="row mb-2">
+                            <div class="col-6">
+                                <p class="pay-content m-0 mt-3">Expiration Date </p>
+                                <input class="form-control mt-2 card-input p-0 pt-2" placeholder="MM/YY or  MM/YYY">
+                            </div>
+                            <div class="col-6">
+                                <p class="pay-content m-0 mt-3">Security Code or CVV </p>
+                                <input class="form-control mt-2 card-input p-0 pt-2" placeholder="3-digit code">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="visa" class="pay-section text-start" style="display:none; margin-bottom:1rem;">
+                        <p class="pay-details mb-3">Payment Details</p>
+                        <p class="pay-content">Credit Card Number</p>
+                        <img class="mb-2" src="img/solar_card.png" alt="" width="24" height="24"><br>
+                        <input class="form-control card-input" placeholder="XXXX ">
+                        <p class="pay-content m-0 mt-3">Name Of Card Holder</p>
+                        <input class="form-control mt-2 card-input p-0 pt-2" placeholder="Name as it appears on card">
+                        <div class="row mb-2">
+                            <div class="col-6">
+                                <p class="pay-content m-0 mt-3">Expiration Date </p>
+                                <input class="form-control mt-2 card-input p-0 pt-2" placeholder="MM/YY or  MM/YYY">
+                            </div>
+                            <div class="col-6">
+                                <p class="pay-content m-0 mt-3">Security Code or CVV </p>
+                                <input class="form-control mt-2 card-input p-0 pt-2" placeholder="3-digit code">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="paypal" class="pay-section text-start" style="display:none; margin-bottom:1rem;">
+                        <p class="pay-details mb-3">Payment Details</p>
+                        <p class="pay-content">Credit Card Number</p>
+                        <img class="mb-2" src="img/solar_card.png" alt="" width="24" height="24"><br>
+                        <input class="form-control card-input" placeholder="XXXX ">
+                        <p class="pay-content m-0 mt-3">Name Of Card Holder</p>
+                        <input class="form-control mt-2 card-input p-0 pt-2" placeholder="Name as it appears on card">
+                        <div class="row mb-2 ">
+                            <div class="col-6">
+                                <p class="pay-content m-0 mt-3">Expiration Date </p>
+                                <input class="form-control mt-2 card-input p-0 pt-2" placeholder="MM/YY or  MM/YYY">
+                            </div>
+                            <div class="col-6">
+                                <p class="pay-content m-0 mt-3">Security Code or CVV </p>
+                                <input class="form-control mt-2 card-input p-0 pt-2" placeholder="3-digit code">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donate-pay d-flex justify-content-center align-items-center mt-4">
+                    <a href="#"
+                        class="text-decoration-none  text-white rounded-3 d-flex justify-content-center align-items-center ">
+                        <i class="fa-solid fa-circle-dollar-to-slot pe-2" width="24px" height="24px"></i>
+                        Donate
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+
+
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+<!-- سكربت طرق الدفع عند النقر على أي واحدة من طرق الدفع الثلاثة تظهر تفاصيلها وعند الضغط مرة اخرى تختفى  -->
+<script>
+    const payOptions = document.querySelectorAll(".pay-option");
+    const paySections = document.querySelectorAll(".pay-section");
+
+    // إخفاء كل الأقسام عند تحميل الصفحة
+    paySections.forEach(section => section.style.display = "none");
+
+    payOptions.forEach(option => {
+        option.addEventListener("click", function (e) {
+            e.preventDefault(); // منع التنقل الافتراضي
+
+            const targetId = this.getAttribute("data-target");
+            const targetSection = document.getElementById(targetId);
+
+            // التحقق إذا القسم ظاهر حاليًا
+            const isVisible = targetSection.style.display === "block";
+
+            // إخفاء جميع الأقسام أولاً
+            paySections.forEach(section => section.style.display = "none");
+
+            // إذا كان القسم غير ظاهر، أظهره
+            if (!isVisible) {
+                targetSection.style.display = "block";
+            }
+        });
+    });
+</script>
+
+<!-- سكربت خاص بالهوفر قوائم الناف بار  -->
+<script>
+    // الحصول على كل الروابط في القائمة
+    const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', function (e) {
+            // فقط امنع التنقل إذا الرابط هو "#" أو فارغ
+            if (this.getAttribute('href') === '#' || this.getAttribute('href') === '') {
+                e.preventDefault();
+            }
+
+            // إزالة active من كل الروابط
+            navLinks.forEach(l => l.classList.remove('active'));
+
+            // إضافة active للرابط المضغوط
+            this.classList.add('active');
+        });
+    });
+</script>
+
+</html>
